@@ -3,3 +3,4 @@ Commit 2: Recorded Cloud Run deployment readiness.
 Commit 3: Noted Gemini AI integration.
 Commit 4: Noted MongoDB persistence setup.
 Commit 5: Logged live civic map capability.
+Commit 6: Logged community verification workflow.
