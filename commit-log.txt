@@ -1,2 +1,3 @@
 Commit 1: Initialized CivicPulse AI deployment notes.
 Commit 2: Recorded Cloud Run deployment readiness.
+Commit 3: Noted Gemini AI integration.
