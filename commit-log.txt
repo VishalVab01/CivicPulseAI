@@ -5,3 +5,4 @@ Commit 4: Noted MongoDB persistence setup.
 Commit 5: Logged live civic map capability.
 Commit 6: Logged community verification workflow.
 Commit 7: Logged Civic Trust Score behavior.
+Commit 8: Logged admin priority queue workflow.
