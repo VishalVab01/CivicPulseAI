@@ -1,1 +1,2 @@
 Commit 1: Initialized CivicPulse AI deployment notes.
+Commit 2: Recorded Cloud Run deployment readiness.
