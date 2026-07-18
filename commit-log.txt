@@ -9,3 +9,4 @@ Commit 8: Logged admin priority queue workflow.
 Commit 9: Logged public resolution timeline.
 Commit 10: Logged impact analytics dashboard.
 Commit 11: Logged Demo City Mode seed flow.
+Commit 12: Logged Google Cloud Run live deployment.
