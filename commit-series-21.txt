@@ -17,3 +17,4 @@ Commit 16: Added another progress note for the commit series.
 Commit 17: Added another progress note for the commit series.
 Commit 18: Added another progress note for the commit series.
 Commit 19: Added another progress note for the commit series.
+Commit 20: Added another progress note for the commit series.
