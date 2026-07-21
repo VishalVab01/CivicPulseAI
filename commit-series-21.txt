@@ -1,1 +1,2 @@
 ﻿Commit 1: Created the 21-commit tracking file.
+Commit 2: Added another progress note for the commit series.
