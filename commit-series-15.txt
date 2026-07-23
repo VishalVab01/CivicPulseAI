@@ -1,1 +1,2 @@
 Commit 1: Started the 15-commit text series.
+Commit 2: Added CivicPulse project tracking note.
