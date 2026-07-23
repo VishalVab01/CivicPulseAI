@@ -6,3 +6,4 @@ Commit 5: Added GitHub synchronization note.
 Commit 6: Added civic reporting feature note.
 Commit 7: Added AI analysis feature note.
 Commit 8: Added duplicate detection feature note.
+Commit 9: Added community verification feature note.
