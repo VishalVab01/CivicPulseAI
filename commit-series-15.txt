@@ -11,3 +11,4 @@ Commit 10: Added admin dashboard feature note.
 Commit 11: Added live map feature note.
 Commit 12: Added timeline transparency note.
 Commit 13: Added impact analytics note.
+Commit 14: Added demo city mode note.
