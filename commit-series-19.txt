@@ -5,3 +5,4 @@ Commit 4: Added live app reference note.
 Commit 5: Added repository sync note.
 Commit 6: Added citizen reporting note.
 Commit 7: Added Gemini analysis note.
+Commit 8: Added duplicate detection note.
