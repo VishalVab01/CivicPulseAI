@@ -1,2 +1,3 @@
 Commit 1: Started the 19-commit text series.
 Commit 2: Added CivicPulse project note.
+Commit 3: Added deployment tracking note.
