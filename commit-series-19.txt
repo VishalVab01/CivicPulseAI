@@ -14,3 +14,4 @@ Commit 13: Added public timeline note.
 Commit 14: Added impact analytics note.
 Commit 15: Added demo city mode note.
 Commit 16: Added Google Cloud deployment note.
+Commit 17: Added GitHub publication note.
