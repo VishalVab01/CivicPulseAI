@@ -7,3 +7,4 @@ Commit 6: Added citizen reporting note.
 Commit 7: Added Gemini analysis note.
 Commit 8: Added duplicate detection note.
 Commit 9: Added trust scoring note.
+Commit 10: Added community verification note.
